@@ -1,0 +1,170 @@
+
+# BÀI 1: TẠO BIẾN
+
+integer_num = 10
+float_num = 3.5
+string_text = "Hello Python"
+
+print(integer_num)
+print(float_num)
+print(string_text)
+
+
+
+# BÀI 2: CHU VI HÌNH TRÒN
+
+PI = 3.14
+r = 5
+chu_vi = 2 * PI * r
+print("Chu vi hình tròn:", chu_vi)
+
+
+
+# BÀI 3: PHÉP TOÁN CƠ BẢN
+
+a = int(input("Nhập số thứ nhất: "))
+b = int(input("Nhập số thứ hai: "))
+
+print("Tổng:", a + b)
+print("Hiệu:", a - b)
+print("Tích:", a * b)
+
+if b != 0:
+    print("Thương:", a / b)
+else:
+    print("Không thể chia cho 0")
+
+
+
+# BÀI 4: HÀM TÍNH TỔNG
+
+def sum_two_numbers(a, b):
+    return a + b
+
+print("Tổng 3 + 5 =", sum_two_numbers(3, 5))
+
+
+
+# BÀI 5: THÔNG TIN CÁ NHÂN
+
+name = "An"
+age = 20
+average_score = 8.5
+
+print("Kiểu dữ liệu:")
+print(type(name))
+print(type(age))
+print(type(average_score))
+
+age_next_year = age + 1
+doubled_score = average_score * 2
+
+print("Tên:", name)
+print("Tuổi:", age)
+print("Tuổi năm sau:", age_next_year)
+print("Điểm TB:", average_score)
+print("Điểm nhân đôi:", doubled_score)
+
+
+
+# BÀI 6: KIỂM TRA SỐ CHẴN
+
+def is_even(n):
+    return n % 2 == 0
+
+print("4 là số chẵn?", is_even(4))
+print("7 là số chẵn?", is_even(7))
+
+
+
+# BÀI 7: SỐ LỚN NHẤT
+
+x = int(input("Nhập số x: "))
+y = int(input("Nhập số y: "))
+z = int(input("Nhập số z: "))
+
+print("Số lớn nhất:", max(x, y, z))
+
+
+
+# BÀI 8: HÀM MẶC ĐỊNH
+
+def greet(name="Student"):
+    print(f"Hello, {name}!")
+
+greet()
+greet("An")
+
+
+
+# BÀI 9: KIỂM TRA TUỔI
+
+age_input = int(input("Nhập tuổi: "))
+
+if 1 <= age_input <= 120:
+    print("Tuổi hợp lệ")
+else:
+    print("Tuổi không hợp lệ")
+
+
+
+# BÀI 10: ĐẾM KÝ TỰ 'a'
+
+text = input("Nhập chuỗi: ")
+print("Số lần chữ 'a':", text.count('a'))
+
+
+# BÀI 11: ĐỔI ĐỘ C → F
+
+
+c = float(input("Nhập nhiệt độ (°C): "))
+f = c * 9 / 5 + 32
+print(f"Nhiệt độ (°F): {f:.2f}")
+
+
+
+# BÀI 12: TÍNH BMI
+
+weight = float(input("Nhập cân nặng (kg): "))
+height = float(input("Nhập chiều cao (m): "))
+
+bmi = weight / (height * height)
+print(f"BMI: {bmi:.2f}")
+
+
+
+# BÀI 13: CHIA 2 SỐ (XỬ LÝ LỖI)
+
+
+try:
+    a = int(input("Nhập số a: "))
+    b = int(input("Nhập số b: "))
+    print("Kết quả:", a / b)
+except ZeroDivisionError:
+    print("Lỗi: Không thể chia cho 0")
+except ValueError:
+    print("Lỗi: Dữ liệu không hợp lệ")
+
+
+# BÀI 14: CĂN BẬC HAI
+
+import math
+
+n = float(input("Nhập số: "))
+if n < 0:
+    print("Không thể tính căn bậc hai số âm")
+else:
+    print("Căn bậc hai:", math.sqrt(n))
+
+
+
+# BÀI 15: 3 SINH VIÊN
+
+for i in range(1, 4):
+    print(f"\nSinh viên {i}")
+    name = input("Tên: ")
+    toan = float(input("Toán: "))
+    ly = float(input("Lý: "))
+    hoa = float(input("Hóa: "))
+
+    avg = (toan + ly +
